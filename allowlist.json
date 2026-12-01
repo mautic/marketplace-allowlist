@@ -106,6 +106,12 @@
           "display_name": "AI Email Sections",
           "minimum_mautic_version": "7.0.0",
           "maximum_mautic_version": null
+        },
+        {
+          "package": "metricool/mautic-housekeeping-bundle",
+          "display_name": "Housekeeping for Mautic",
+          "minimum_mautic_version": "5.2.0",
+          "maximum_mautic_version": "5.2.99"
         }
     ]
 }
