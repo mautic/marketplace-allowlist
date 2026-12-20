@@ -42,6 +42,42 @@
             "maximum_mautic_version": null
         },
         {
+            "package": "granam/mautic-greek-vocative-bundle",
+            "display_name": "Greek Vocative Bundle",
+            "minimum_mautic_version": "5.2.0",
+            "maximum_mautic_version": null
+        },
+        {
+            "package": "granam/mautic-latvian-vocative-bundle",
+            "display_name": "Latvian Vocative Bundle",
+            "minimum_mautic_version": "5.2.0",
+            "maximum_mautic_version": null
+        },
+        {
+            "package": "granam/mautic-lithuanian-vocative-bundle",
+            "display_name": "Lithuanian Vocative Bundle",
+            "minimum_mautic_version": "5.2.0",
+            "maximum_mautic_version": null
+        },
+        {
+            "package": "granam/mautic-polish-vocative-bundle",
+            "display_name": "Polish Vocative Bundle",
+            "minimum_mautic_version": "5.2.0",
+            "maximum_mautic_version": null
+        },
+        {
+            "package": "granam/mautic-serbian-vocative-bundle",
+            "display_name": "Serbian Vocative Bundle",
+            "minimum_mautic_version": "5.2.0",
+            "maximum_mautic_version": null
+        },
+        {
+            "package": "granam/mautic-ukrainian-vocative-bundle",
+            "display_name": "Ukrainian Vocative Bundle",
+            "minimum_mautic_version": "5.2.0",
+            "maximum_mautic_version": null
+        },
+        {
             "package": "webmecanik/mautic-bitly-bundle",
             "display_name": "Bitly Bundle",
             "minimum_mautic_version": "5.0.0",
