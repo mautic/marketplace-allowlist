@@ -136,6 +136,12 @@
           "display_name": "AI Email Sections",
           "minimum_mautic_version": "7.0.0",
           "maximum_mautic_version": null
+        },
+        {
+          "package": "kipwise/mautic-kipwise-agent",
+          "display_name": "Kipwise Agent",
+          "minimum_mautic_version": "7.0.0",
+          "maximum_mautic_version": null
         }
     ]
 }
